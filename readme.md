@@ -1,5 +1,12 @@
 # Three.js Journey
 
+
+<img width="1296" alt="Capture d’écran 2022-11-29 à 22 06 58" src="https://user-images.githubusercontent.com/18366294/204647691-61459432-009e-4fdd-a791-a94c08de1781.png">
+
+
+https://importing-and-optimizing-the-scene.vercel.app/
+
+
 ## Setup
 Download [Node.js](https://nodejs.org/en/download/).
 Run this followed commands:
